@@ -1,0 +1,214 @@
+/* Tema unificato Nemo: nero unico (#111111) + rosso bordo attivo Hyprland (#77010A) */
+
+.nemo-window,
+.nemo-window.background,
+.nemo-window:backdrop,
+.nemo-window.background:backdrop,
+.nemo-window paned,
+.nemo-window paned:backdrop,
+.nemo-window scrolledwindow,
+.nemo-window scrolledwindow:backdrop,
+.nemo-window notebook,
+.nemo-window notebook:backdrop,
+.nemo-window notebook > stack,
+.nemo-window notebook > header,
+.nemo-window .nemo-window-pane,
+.nemo-window .nemo-window-pane:backdrop,
+.nemo-window .nemo-inactive-pane .view,
+.nemo-window .view,
+.nemo-window .view:backdrop,
+.nemo-window iconview,
+.nemo-window iconview:backdrop,
+.nemo-window treeview.view,
+.nemo-window treeview.view:backdrop,
+.nemo-window menubar,
+.nemo-window menubar:backdrop,
+.nemo-window toolbar,
+.nemo-window toolbar:backdrop,
+.nemo-window .primary-toolbar,
+.nemo-window .primary-toolbar:backdrop,
+.nemo-window statusbar,
+.nemo-window statusbar:backdrop,
+.nemo-window .floating-bar {
+    background-color: #111111;
+    background-image: none;
+}
+
+.nemo-window,
+.nemo-window .view,
+.nemo-window iconview,
+.nemo-window treeview.view,
+.nemo-window toolbar {
+    color: #ffffff;
+}
+
+.nemo-window:backdrop,
+.nemo-window .view:backdrop,
+.nemo-window iconview:backdrop,
+.nemo-window treeview.view:backdrop,
+.nemo-window toolbar:backdrop {
+    color: #cccccc;
+}
+
+/* Barra dei menu in alto ("File", "Modifica", "Visualizza", ecc.) */
+.nemo-window menubar > menuitem,
+.nemo-window menubar > menuitem:backdrop,
+.nemo-window menubar > menuitem label,
+.nemo-window menubar > menuitem:backdrop label {
+    color: #77010A;
+}
+
+.nemo-window menubar > menuitem:hover,
+.nemo-window menubar > menuitem:selected,
+.nemo-window menubar > menuitem:hover label,
+.nemo-window menubar > menuitem:selected label {
+    background-color: #77010A;
+    box-shadow: none;
+    color: #ffffff;
+}
+
+/* Barra laterale sinistra (Home, Documenti, Musica, ecc.) + barra spazio disco */
+.nemo-window .nemo-places-sidebar,
+.nemo-window .nemo-places-sidebar:backdrop,
+.nemo-window .nemo-places-sidebar .view,
+.nemo-window .nemo-places-sidebar .view:backdrop,
+.nemo-window .places-treeview,
+.nemo-window .places-treeview:backdrop {
+    background-color: #111111;
+    background-image: none;
+    color: #77010A;
+    -NemoPlacesTreeView-disk-full-fg-color: #77010A;
+    -NemoPlacesTreeView-disk-full-bg-color: #242424;
+}
+
+.nemo-window .nemo-places-sidebar .view:selected,
+.nemo-window .nemo-places-sidebar .view:selected:focus,
+.nemo-window .nemo-places-sidebar .view:selected:backdrop,
+.nemo-window .places-treeview:selected,
+.nemo-window .places-treeview:selected:focus,
+.nemo-window .places-treeview:selected:backdrop {
+    background-color: #77010A;
+    color: #ffffff;
+    -NemoPlacesTreeView-disk-full-fg-color: #ffffff;
+    -NemoPlacesTreeView-disk-full-bg-color: #440005;
+}
+
+/* Selezione nell'area file principale */
+.nemo-window .view:selected,
+.nemo-window .view:selected:focus,
+.nemo-window iconview:selected,
+.nemo-window iconview:selected:focus,
+.nemo-window treeview.view:selected,
+.nemo-window treeview.view:selected:focus {
+    background-color: #77010A;
+    color: #ffffff;
+}
+
+.nemo-window .view:selected:backdrop,
+.nemo-window iconview:selected:backdrop,
+.nemo-window treeview.view:selected:backdrop {
+    background-color: #550107;
+    color: #ffffff;
+}
+
+/* Pulsanti toolbar, pathbar e header vista elenco (icone lasciate neutre) */
+.nemo-window toolbar button,
+.nemo-window toolbar button:backdrop,
+.nemo-window .path-bar button,
+.nemo-window .path-bar button:backdrop,
+.nemo-window treeview.view header button,
+.nemo-window treeview.view header button:backdrop {
+    background-color: #111111;
+    background-image: none;
+    border-color: #1f1f1f;
+    box-shadow: none;
+    color: #cccccc;
+}
+
+.nemo-window toolbar button:hover,
+.nemo-window .path-bar button:hover,
+.nemo-window treeview.view header button:hover {
+    background-color: #1c1c1c;
+    background-image: none;
+    color: #ffffff;
+}
+
+.nemo-window toolbar button:checked,
+.nemo-window toolbar button:active,
+.nemo-window .path-bar button:checked,
+.nemo-window .path-bar button:active {
+    background-color: #77010A;
+    background-image: none;
+    color: #ffffff;
+}
+
+/* Barra percorso / ricerca */
+.nemo-window entry,
+.nemo-window entry:backdrop {
+    background-color: #111111;
+    background-image: none;
+    border-color: #242424;
+    color: #ffffff;
+}
+
+.nemo-window entry:focus {
+    border-color: #77010A;
+}
+
+/* Separatori e scrollbar */
+.nemo-window paned > separator,
+.nemo-window separator {
+    background-color: #1f1f1f;
+}
+
+.nemo-window scrollbar,
+.nemo-window scrollbar trough {
+    background-color: #111111;
+    border: none;
+}
+
+.nemo-window scrollbar slider {
+    background-color: #2a2a2a;
+}
+
+.nemo-window scrollbar slider:hover,
+.nemo-window scrollbar slider:active {
+    background-color: #77010A;
+}
+
+.nemo-window statusbar,
+.nemo-window statusbar:backdrop {
+    color: #888888;
+    border-top: 1px solid #1f1f1f;
+}
+
+/* Barra zoom in basso a destra */
+.nemo-window scale trough,
+.nemo-window scale trough:backdrop,
+.nemo-window scale fill,
+.nemo-window scale fill:backdrop {
+    background-color: #242424;
+    border-color: #1f1f1f;
+}
+
+.nemo-window scale highlight,
+.nemo-window scale highlight:backdrop {
+    background-color: #77010A;
+    border-color: #77010A;
+}
+
+.nemo-window scale slider,
+.nemo-window scale slider:backdrop,
+.nemo-window scale slider:active {
+    background-color: #77010A;
+    background-image: none;
+    border-color: #77010A;
+    box-shadow: none;
+}
+
+.nemo-window scale slider:hover {
+    background-color: #96020d;
+    background-image: none;
+    border-color: #ffffff;
+    box-shadow: none;
+}
