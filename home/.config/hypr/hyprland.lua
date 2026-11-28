@@ -205,8 +205,8 @@ hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("pamixer -ui 5 && pamixer --get-
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("pamixer -ud 5 && pamixer --get-volume > " .. wobSocket), { locked = true, repeating = true })
 hl.bind("XF86AudioMute",        hl.dsp.exec_cmd("pamixer --toggle-mute && ( pamixer --get-mute && echo 0 > " .. wobSocket .. " )"), { locked = true, repeating = true })
 hl.bind("XF86AudioMicMute",     hl.dsp.exec_cmd("pactl set-source-mute @DEFAULT_SOURCE@ toggle"), { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessDown",hl.dsp.exec_cmd("brightnessctl set 5%- | sed -En 's/.*\\(([0-9]+)%\\).*/\\1/p' > " .. wobSocket), { locked = true, repeating = true })
-hl.bind("XF86MonBrightnessUp",  hl.dsp.exec_cmd("brightnessctl set +5% | sed -En 's/.*\\(([0-9]+)%\\).*/\\1/p' > " .. wobSocket), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessDown",hl.dsp.exec_cmd("brightnessctl -c backlight set 5%- | sed -En 's/.*\\(([0-9]+)%\\).*/\\1/p' > " .. wobSocket), { locked = true, repeating = true })
+hl.bind("XF86MonBrightnessUp",  hl.dsp.exec_cmd("brightnessctl -c backlight set +5% | sed -En 's/.*\\(([0-9]+)%\\).*/\\1/p' > " .. wobSocket), { locked = true, repeating = true })
 
 -- Autostart
 hl.on("hyprland.start", function()
